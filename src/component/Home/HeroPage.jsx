@@ -13,26 +13,12 @@ export default function Home() {
         <div className="relative mx-auto grid min-h-[calc(100vh-80px)] max-w-7xl items-center gap-12 px-6 py-16 lg:grid-cols-2 lg:px-8">
           {/* LEFT SIDE - INTRODUCTION */}
           <div className="order-2 lg:order-1">
-            {/* Small badge */}
-            <div className="mb-5 inline-flex items-center gap-2 rounded-full border border-sky-200 bg-sky-50 px-4 py-2">
-              <span className="h-2 w-2 rounded-full bg-red-500"></span>
-              <span className="text-sm font-medium text-sky-700">
-                Welcome to my journey
-              </span>
-            </div>
-
             {/* Heading */}
-            <h1 className="text-4xl font-bold leading-tight text-gray-900 sm:text-5xl lg:text-6xl">
-              Hello, I&apos;m <span className="text-sky-500">Hem</span>
+            <h1 className="text-4xl font-bold leading-tight text-gray-900 sm:text-4xl lg:text-6xl">
+              Hello, I&apos;m{" "}
+              <span className="text-sky-500">Hem Raj Bhatta</span>
               <span className="text-red-500">.</span>
             </h1>
-
-            {/* Introduction */}
-            <p className="mt-6 max-w-xl text-lg leading-8 text-gray-600">
-              Welcome to my personal space where I share my journey,
-              experiences, goals, plans, and the lessons I have learned along
-              the way.
-            </p>
 
             <p className="mt-4 max-w-xl text-base leading-7 text-gray-500">
               I believe every journey starts with a small step. This website is
