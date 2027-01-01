@@ -38,11 +38,11 @@ const Header = () => {
 
             <div>
               <h1 className="text-base font-bold tracking-wide text-gray-900 sm:text-lg">
-                Hem
+                Hem Raj Bhatta
               </h1>
 
               <p className="text-[11px] font-medium text-sky-600 sm:text-xs">
-                My Journey
+                CCM RSP || Educator
               </p>
             </div>
           </Link>
